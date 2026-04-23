@@ -1,12 +1,12 @@
-package org.kaif.emproject.controller;
+package org.codingwallah.emproject.controller;
 
 import org.springframework.web.bind.annotation.RestController;
 
 
 import java.util.List;
 
-import org.kaif.emproject.model.Employee;
-import org.kaif.emproject.services.EmployeeSerivce;
+import org.codingwallah.emproject.model.Employee;
+import org.codingwallah.emproject.services.EmployeeSerivce;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.DeleteMapping;

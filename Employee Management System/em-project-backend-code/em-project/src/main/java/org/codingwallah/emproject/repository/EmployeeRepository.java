@@ -1,6 +1,6 @@
-package org.kaif.emproject.repository;
+package org.codingwallah.emproject.repository;
 
-import org.kaif.emproject.entity.EmployeeEntity;
+import org.codingwallah.emproject.entity.EmployeeEntity;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

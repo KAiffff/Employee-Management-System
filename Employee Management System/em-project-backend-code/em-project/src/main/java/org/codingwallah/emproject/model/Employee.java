@@ -1,4 +1,4 @@
-package org.kaif.emproject.model;
+package org.codingwallah.emproject.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
